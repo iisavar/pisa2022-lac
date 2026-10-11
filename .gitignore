@@ -17,3 +17,7 @@ output/supp/.cache/
 
 # Configuración local de Claude Code (rutas de la PC)
 .claude/settings.local.json
+
+# Claves
+.env
+.env.*
