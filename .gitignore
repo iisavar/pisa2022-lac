@@ -1,0 +1,19 @@
+# Microdatos de PISA (OCDE): solo locales, no se versionan ni se suben
+data/raw/*
+!data/raw/README.txt
+data/processed/
+*.SAV
+*.sav
+*.rds
+*.zip
+
+# Cache del paso suplementario
+output/supp/.cache/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Configuración local de Claude Code (rutas de la PC)
+.claude/settings.local.json

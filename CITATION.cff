@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the article."
+title: 'Replication code for "Do Home Digital Resources Bridge or Widen the Achievement Gap? Evidence from PISA 2022 in Latin America and the Caribbean"'
+type: software
+authors:
+  - family-names: "Isa-Vargas"
+    given-names: "Ignacio"
+    orcid: "https://orcid.org/0009-0007-9837-4500"
+    affiliation: "Universidad Estatal de Milagro (UNEMI), Ecuador"
+  - family-names: "Fajardo-Aguilar"
+    given-names: "Pedro Javier"
+    orcid: "https://orcid.org/0009-0004-8499-1282"
+    affiliation: "Universidad Estatal de Milagro (UNEMI), Ecuador"
+version: "1.0.0"
+doi: "10.5281/zenodo.22962495"
+license: MIT
+repository-code: "https://doi.org/10.5281/zenodo.22962495"
+keywords:
+  - PISA 2022
+  - digital divide
+  - socioeconomic gradient
+  - Latin America and the Caribbean
+  - multiple imputation
+  - plausible values
+  - R
