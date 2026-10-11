@@ -16,4 +16,4 @@ Movido el 2026-10-10 desde
 ## Dónde está lo demás
 - Manuscrito, pruebas de imprenta, certificado y entregables: `C:\Users\USER\Documents\02_Investigacion\PISA_Education_Sciences\`.
 - Copias viejas del código (`_copia_20260924`, `old_langn_run`, `staging_style`, `verificacion_zip`): `C:\dev\_ARCHIVO\pisa2022-lac\`.
-- Ficha: `C:\segundo-cerebro\proyectos\pisa2022-lac.md`.
+- Ficha: `C:\segundo-cerebro\proyectos\Paper PISA 2022 Latinoamérica - Ignacio.md`.
