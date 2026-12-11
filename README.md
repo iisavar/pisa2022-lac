@@ -2,7 +2,7 @@
 
 Replication code for the article:
 
-> **Do Home Digital Resources Bridge or Widen the Achievement Gap? Evidence from PISA 2022 in Latin America and the Caribbean.** *Education Sciences* (MDPI).
+> **Do Home Digital Resources Bridge or Widen the Achievement Gap? Evidence from PISA 2022 in Latin America and the Caribbean.** *Education Sciences*, 16(10), 1709 (2026). https://doi.org/10.3390/educsci16101709
 
 The scripts reproduce every table and figure of the article and the full Supplementary Materials (Tables S1 to S12) from the public PISA 2022 student file. The analysis covers 89,339 students in 13 education systems and estimates whether home digital resources (ICTRES) moderate the socioeconomic gradient (ESCS) in mathematics and reading.
 
@@ -92,6 +92,8 @@ Intermediate results of the supplementary step are cached in `output/supp/.cache
 ## Citation
 
 If you use this code, please cite both the article and the code:
+
+> Isa-Vargas, I., & Fajardo-Aguilar, P. J. (2026). Do home digital resources bridge or widen the achievement gap? Evidence from PISA 2022 in Latin America and the Caribbean. *Education Sciences*, *16*(10), 1709. https://doi.org/10.3390/educsci16101709
 
 > Isa-Vargas, I., & Fajardo-Aguilar, P. J. (2026). *Replication code for "Do Home Digital Resources Bridge or Widen the Achievement Gap? Evidence from PISA 2022 in Latin America and the Caribbean"* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22962495
 

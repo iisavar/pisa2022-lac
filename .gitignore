@@ -21,3 +21,8 @@ output/supp/.cache/
 # Claves
 .env
 .env.*
+
+# Notas internas y configuración local (no se publican)
+CLAUDE.md
+LEEME.md
+.pre-commit-config.yaml
