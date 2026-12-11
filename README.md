@@ -93,7 +93,7 @@ Intermediate results of the supplementary step are cached in `output/supp/.cache
 
 If you use this code, please cite both the article and the code:
 
-> Isa-Vargas, I., & Fajardo-Aguilar, P. J. (2026). Do home digital resources bridge or widen the achievement gap? Evidence from PISA 2022 in Latin America and the Caribbean. *Education Sciences*, *16*(10), 1709. https://doi.org/10.3390/educsci16101709
+> Torres-Ordóñez, L. H., Isa-Vargas, I., Fajardo-Aguilar, P. J., Romero Mendoza, S. I., Cárdenas Dávila, V. G., & Calderón Cisneros, J. T. (2026). Do home digital resources bridge or widen the achievement gap? Evidence from PISA 2022 in Latin America and the Caribbean. *Education Sciences*, *16*(10), 1709. https://doi.org/10.3390/educsci16101709
 
 > Isa-Vargas, I., & Fajardo-Aguilar, P. J. (2026). *Replication code for "Do Home Digital Resources Bridge or Widen the Achievement Gap? Evidence from PISA 2022 in Latin America and the Caribbean"* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22962495
 
